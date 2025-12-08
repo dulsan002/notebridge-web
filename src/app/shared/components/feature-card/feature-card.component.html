@@ -1,0 +1,29 @@
+<div
+  class="group bg-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 hover:border-primary-200 transform hover:-translate-y-1"
+>
+  <div [class]="'inline-flex p-4 rounded-xl mb-6 ' + bgColor">
+    <svg
+      [class]="'w-8 h-8 ' + iconColor"
+      fill="none"
+      stroke="currentColor"
+      viewBox="0 0 24 24"
+    >
+      <path
+        [attr.d]="icon"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+      />
+    </svg>
+  </div>
+
+  <h3
+    class="text-xl font-bold text-gray-900 mb-3 group-hover:text-primary-600 transition-colors"
+  >
+    {{ title }}
+  </h3>
+
+  <p class="text-gray-600 leading-relaxed">
+    {{ description }}
+  </p>
+</div>

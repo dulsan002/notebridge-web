@@ -1,0 +1,303 @@
+<div class="min-h-screen bg-gray-50">
+  <!-- Navbar -->
+  <app-navbar />
+
+  <!-- Hero Section -->
+  <app-hero-section />
+
+  <!-- Features Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+          Everything You Need for Academic Success
+        </h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+          Access comprehensive learning resources, collaborate with peers, and
+          engage in meaningful academic discussions.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <app-feature-card
+          [icon]="
+            'M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253'
+          "
+          title="Academic Materials"
+          description="Access a vast library of lecture notes, study guides, research papers, and educational resources shared by students and lecturers."
+          iconColor="text-blue-600"
+          bgColor="bg-blue-50"
+        />
+
+        <app-feature-card
+          [icon]="
+            'M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z'
+          "
+          title="Study Groups"
+          description="Join or create study groups to collaborate with classmates, share insights, and work together on academic projects."
+          iconColor="text-purple-600"
+          bgColor="bg-purple-50"
+        />
+
+        <app-feature-card
+          [icon]="
+            'M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z'
+          "
+          title="Discussions"
+          description="Engage in meaningful conversations, ask questions, share knowledge, and connect with the academic community."
+          iconColor="text-green-600"
+          bgColor="bg-green-50"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Categories Section -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+          Explore Popular Categories
+        </h2>
+        <p class="text-lg text-gray-600">Browse materials by subject area</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-4">
+        <app-category-chip
+          label="Computer Science"
+          [icon]="
+            'M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z'
+          "
+        />
+        <app-category-chip
+          label="Engineering"
+          [icon]="
+            'M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z'
+          "
+        />
+        <app-category-chip
+          label="Business"
+          [icon]="
+            'M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z'
+          "
+        />
+        <app-category-chip
+          label="Mathematics"
+          [icon]="
+            'M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z'
+          "
+        />
+        <app-category-chip
+          label="Languages"
+          [icon]="
+            'M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129'
+          "
+        />
+        <app-category-chip
+          label="Sciences"
+          [icon]="
+            'M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z'
+          "
+        />
+        <app-category-chip
+          label="Medicine"
+          [icon]="
+            'M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z'
+          "
+        />
+        <app-category-chip
+          label="Arts"
+          [icon]="
+            'M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01'
+          "
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Materials Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center mb-12">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">
+            Latest Public Materials
+          </h2>
+          <p class="text-lg text-gray-600">Recently shared by the community</p>
+        </div>
+        <a
+          routerLink="/materials"
+          class="hidden sm:inline-flex items-center px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium"
+        >
+          View All Materials
+          <svg
+            class="ml-2 w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M13 7l5 5m0 0l-5 5m5-5H6"
+            />
+          </svg>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <app-material-card
+          title="Introduction to Data Structures and Algorithms"
+          description="Comprehensive guide covering fundamental data structures including arrays, linked lists, stacks, queues, trees, and graphs with practical examples."
+          category="Computer Science"
+          fileType="PDF"
+          author="Dr. Sarah Johnson"
+          [downloads]="1247"
+        />
+
+        <app-material-card
+          title="Advanced Calculus: Limits and Continuity"
+          description="Detailed lecture notes on limits, continuity, derivatives, and their applications in real-world problem solving."
+          category="Mathematics"
+          fileType="PDF"
+          author="Prof. Michael Chen"
+          [downloads]="892"
+        />
+
+        <app-material-card
+          title="Business Strategy and Management Principles"
+          description="Essential concepts in strategic planning, organizational behavior, and modern management practices for business students."
+          category="Business"
+          fileType="DOCX"
+          author="Dr. Emily Roberts"
+          [downloads]="654"
+        />
+      </div>
+
+      <div class="text-center mt-12 sm:hidden">
+        <a
+          routerLink="/materials"
+          class="inline-flex items-center px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium"
+        >
+          View All Materials
+          <svg
+            class="ml-2 w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M13 7l5 5m0 0l-5 5m5-5H6"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community Preview Section -->
+  <section class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center mb-12">
+        <div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">
+            What's Happening in the Community?
+          </h2>
+          <p class="text-lg text-gray-600">Join the conversation</p>
+        </div>
+        <a
+          routerLink="/community"
+          class="hidden sm:inline-flex items-center px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium"
+        >
+          Go to Community
+          <svg
+            class="ml-2 w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M13 7l5 5m0 0l-5 5m5-5H6"
+            />
+          </svg>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <app-post-card
+          author="Alex Thompson"
+          timeAgo="2 hours ago"
+          content="Just finished reviewing the new calculus materials shared by Prof. Chen. The explanations are crystal clear and the practice problems are really helpful. Highly recommend checking them out if you're struggling with limits!"
+          [likes]="24"
+          [comments]="8"
+        />
+
+        <app-post-card
+          author="Maria Garcia"
+          timeAgo="5 hours ago"
+          content="Looking for study partners for the upcoming Data Structures exam. Anyone interested in forming a study group? We could meet twice a week to review concepts and work through practice problems together."
+          [likes]="18"
+          [comments]="12"
+        />
+      </div>
+
+      <div class="text-center mt-12 sm:hidden">
+        <a
+          routerLink="/community"
+          class="inline-flex items-center px-6 py-3 bg-primary-600 text-white rounded-lg hover:bg-primary-700 transition-colors font-medium"
+        >
+          Go to Community
+          <svg
+            class="ml-2 w-5 h-5"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M13 7l5 5m0 0l-5 5m5-5H6"
+            />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 bg-gradient-to-r from-primary-600 to-purple-600">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl sm:text-4xl font-bold text-white mb-4">
+        Ready to Start Your Learning Journey?
+      </h2>
+      <p class="text-xl text-primary-100 mb-8">
+        Join thousands of students and lecturers sharing knowledge every day.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a
+          routerLink="/auth/register"
+          class="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-primary-600 bg-white rounded-xl hover:bg-gray-50 transition-all duration-200 shadow-lg"
+        >
+          Get Started Free
+        </a>
+        <a
+          routerLink="/materials"
+          class="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white bg-white/10 backdrop-blur-sm rounded-xl hover:bg-white/20 transition-all duration-200 border-2 border-white/30"
+        >
+          Explore Materials
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <app-footer />
+</div>

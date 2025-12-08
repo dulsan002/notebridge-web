@@ -1,0 +1,66 @@
+<nav class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <!-- Logo -->
+      <div class="flex items-center">
+        <a routerLink="/" class="flex items-center space-x-2">
+          <div
+            class="w-8 h-8 bg-gradient-to-br from-primary-600 to-primary-800 rounded-lg flex items-center justify-center"
+          >
+            <span class="text-white font-bold text-lg">N</span>
+          </div>
+          <span class="text-xl font-bold text-gray-900">NoteBridge</span>
+        </a>
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="hidden md:flex items-center space-x-8">
+        <a
+          routerLink="/"
+          routerLinkActive="text-primary-600 font-semibold"
+          [routerLinkActiveOptions]="{ exact: true }"
+          class="text-gray-700 hover:text-primary-600 transition-colors duration-200"
+        >
+          Home
+        </a>
+        <a
+          routerLink="/materials"
+          routerLinkActive="text-primary-600 font-semibold"
+          class="text-gray-700 hover:text-primary-600 transition-colors duration-200"
+        >
+          Materials
+        </a>
+        <a
+          routerLink="/groups"
+          routerLinkActive="text-primary-600 font-semibold"
+          class="text-gray-700 hover:text-primary-600 transition-colors duration-200"
+        >
+          Groups
+        </a>
+        <a
+          routerLink="/community"
+          routerLinkActive="text-primary-600 font-semibold"
+          class="text-gray-700 hover:text-primary-600 transition-colors duration-200"
+        >
+          Community
+        </a>
+      </div>
+
+      <!-- Auth Buttons -->
+      <div class="flex items-center space-x-4">
+        <a
+          routerLink="/auth/login"
+          class="hidden sm:inline-flex px-4 py-2 text-sm font-medium text-gray-700 hover:text-primary-600 transition-colors duration-200"
+        >
+          Login
+        </a>
+        <a
+          routerLink="/auth/register"
+          class="inline-flex px-4 py-2 text-sm font-medium text-white bg-primary-600 rounded-lg hover:bg-primary-700 transition-colors duration-200 shadow-sm"
+        >
+          Register
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
